@@ -1,0 +1,1 @@
+# quotex-ai-otc-analyzer-
